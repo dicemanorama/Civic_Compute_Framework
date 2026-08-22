@@ -21,8 +21,14 @@ The framework is published as a multi-page website at the [GitHub Pages URL abov
 ### Compute as a Permit Condition
 Data centers require enormous power grid allocations, water rights, and local permitting goodwill. Municipalities currently hold rare and time-limited leverage over these facilities. This framework argues that a portion of compute capacity should be negotiated as a public benefit during the permitting process — securing the infrastructure cities will need for public AI services before those services are even built.
 
+The April 2026 draft cited hyperscaler capex above $630B. By the August 2026 refresh, current estimates had moved materially higher: Moody's projected roughly $785B in 2026 hyperscaler capex and nearly $1T by 2027, while Goldman Sachs Research estimated global AI investment above $1T in 2026. Morgan Stanley has also described a multi-trillion data-center buildout through 2028. The permitting window remains open, but it is narrowing.
+
 ### The True Cost Is Inference
 Model development is a one-time capital expense. Inference — every query, every decision, every interaction with a public-facing AI system — is a recurring cost that compounds forever. Locking in compute access now, while leverage exists, hedges decades of operational dependency.
+
+Early data-center Community Benefits Agreements are starting to appear, but they mostly cover money, jobs, water, energy, transparency, and mitigation. Lancaster, Pennsylvania's AI Hub CBA secured $20.25M in community and clean-energy contributions, water limits, public-records treatment, and operating conditions. St. Louis approved a 2026 permit with conditions and a community-benefit framework. These are useful precedents, but they still do not appear to lock in transferable public GPU-hour allocations. That remains the distinctive proposal here.
+
+Source notes for the August 2026 refresh are collected in [UPDATE_LOG.md](UPDATE_LOG.md).
 
 ### A Three-Layer Governance Architecture
 
@@ -71,7 +77,7 @@ Explainability requirements — what changed and what the downstream effects wer
 
 ## Status
 
-This framework is in **public draft**. The ideas here are early and intentionally open. The goal is to invite reaction, criticism, and improvement from municipal officials, policy researchers, civic technologists, and engaged citizens.
+This framework is in **public draft**. The ideas here are early and intentionally open. The document was refreshed in August 2026 to update facts, numbers, and examples while preserving the original architecture and principles. The goal is to invite reaction, criticism, and improvement from municipal officials, policy researchers, civic technologists, and engaged citizens.
 
 ---
 
