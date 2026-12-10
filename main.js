@@ -1,4 +1,7 @@
 (function () {
+  // Add js class to html element to enable JS-dependent styles
+  document.documentElement.classList.add("js");
+
   var revealEls = document.querySelectorAll(".reveal");
   var revealObserver = new IntersectionObserver(
     function (entries) {
